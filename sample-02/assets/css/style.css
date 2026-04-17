@@ -1,0 +1,35 @@
+.content{
+    width: 100%;
+    max-width: 1440px;
+    display: flex;
+    margin: auto;
+    gap: 3%;
+}
+.card{
+    width: 50%;
+    position: relative;
+}
+
+.img{
+    width: 100%;
+    height: 200px;
+    background-color: aqua;
+}
+
+.text{
+    position: absolute;
+    bottom: 10%;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.sub-txt{
+    color: gray;
+    margin-bottom: 10px;
+}
+
+@media(max-width:1440px){
+    .content{
+        width: 96%;
+    }
+}
